@@ -1,0 +1,52 @@
+[04-May-2026 08:48:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function getDB() in /home/cibunarh/testiot.cibunarhiap.id/api.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/cibunarh/testiot.cibunarhiap.id/api.php on line 42
+[04-May-2026 08:48:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function getDB() in /home/cibunarh/testiot.cibunarhiap.id/api.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/cibunarh/testiot.cibunarhiap.id/api.php on line 15
+[04-May-2026 08:49:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function getDB() in /home/cibunarh/testiot.cibunarhiap.id/api.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/cibunarh/testiot.cibunarhiap.id/api.php on line 15
+[04-May-2026 08:49:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function getDB() in /home/cibunarh/testiot.cibunarhiap.id/api.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/cibunarh/testiot.cibunarhiap.id/api.php on line 42
+[04-May-2026 08:49:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function getDB() in /home/cibunarh/testiot.cibunarhiap.id/api.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/cibunarh/testiot.cibunarhiap.id/api.php on line 42
+[04-May-2026 08:49:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function getDB() in /home/cibunarh/testiot.cibunarhiap.id/api.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/cibunarh/testiot.cibunarhiap.id/api.php on line 15
+[04-May-2026 09:34:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/cibunarh/testiot.cibunarhiap.id/api.php:292
+Stack trace:
+#0 {main}
+  thrown in /home/cibunarh/testiot.cibunarhiap.id/api.php on line 292
+[04-May-2026 09:34:06 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/cibunarh/testiot.cibunarhiap.id/api.php:292
+Stack trace:
+#0 {main}
+  thrown in /home/cibunarh/testiot.cibunarhiap.id/api.php on line 292
+[04-May-2026 09:42:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/cibunarh/testiot.cibunarhiap.id/api.php:292
+Stack trace:
+#0 {main}
+  thrown in /home/cibunarh/testiot.cibunarhiap.id/api.php on line 292
+[04-May-2026 09:42:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::get_result() in /home/cibunarh/testiot.cibunarhiap.id/api.php:292
+Stack trace:
+#0 {main}
+  thrown in /home/cibunarh/testiot.cibunarhiap.id/api.php on line 292
+[04-May-2026 09:58:47 Asia/Jakarta] PHP Warning:  file_get_contents(/home/cibunarh/testiot.cibunarhiap.id/index.html): Failed to open stream: No such file or directory in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 15
+[04-May-2026 10:09:54 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 44
+[04-May-2026 10:09:55 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 44
+[04-May-2026 10:10:50 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 44
+[04-May-2026 10:11:22 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 44
+[04-May-2026 10:11:56 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 44
+[04-May-2026 10:13:18 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 44
+[04-May-2026 10:13:31 Asia/Jakarta] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 44
+[04-May-2026 10:13:42 Asia/Jakarta] PHP Warning:  file_get_contents(/home/cibunarh/testiot.cibunarhiap.id/index.html): Failed to open stream: No such file or directory in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 15
+[04-May-2026 10:13:58 Asia/Jakarta] PHP Warning:  file_get_contents(/home/cibunarh/testiot.cibunarhiap.id/index.html): Failed to open stream: No such file or directory in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 15
+[04-May-2026 10:36:57 Asia/Jakarta] PHP Warning:  file_get_contents(/home/cibunarh/testiot.cibunarhiap.id/index.html): Failed to open stream: No such file or directory in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 15
+[04-May-2026 10:36:58 Asia/Jakarta] PHP Warning:  file_get_contents(/home/cibunarh/testiot.cibunarhiap.id/index.html): Failed to open stream: No such file or directory in /home/cibunarh/testiot.cibunarhiap.id/index.php on line 15
